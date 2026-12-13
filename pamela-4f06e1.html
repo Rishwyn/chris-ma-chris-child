@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pamela’s Christmas chit</title>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#123c32;color:#14302a;font:18px/1.5 system-ui,sans-serif;text-align:center}
+main{background:#fffdf6;border-top:12px solid #a8233b;border-radius:6px;padding:32px 24px;margin:20px;width:min(340px,85vw)}
+h1,#child{font-family:"Berkshire Swash",Georgia,serif;font-weight:400}#child{font-size:2.6rem;color:#a8233b;margin:8px 0}
+button{font:700 1rem system-ui;background:#a8233b;color:#fff;border:0;border-radius:99px;padding:12px 22px;cursor:pointer}</style></head>
+<body><main><h1>Hi Pamela 🎄</h1><p>Your Chris child is waiting. Make sure nobody is peeking.</p>
+<div id="child" hidden></div><p><button id="b">Open my chit</button></p></main>
+<script>const c=document.getElementById("child"),b=document.getElementById("b");
+b.onclick=()=>{c.hidden=!c.hidden;c.textContent=c.hidden?"":atob("Tml2aQ==");b.textContent=c.hidden?"Open my chit":"Hide it"}</script></body></html>
